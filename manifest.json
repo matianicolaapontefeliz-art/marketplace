@@ -1,0 +1,122 @@
+{
+  "name": "GROW Marketplace",
+  "short_name": "Marketplace",
+  "description": "Compra productos, pide comida, haz encargos y agenda citas en negocios cerca de ti.",
+  "id": "/marketplace/",
+  "start_url": "/marketplace/",
+  "scope": "/marketplace/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "es",
+  "dir": "ltr",
+  "background_color": "#ffffff",
+  "theme_color": "#0e8540",
+  "categories": [
+    "shopping",
+    "food",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "iconos/marketplace-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iconos/marketplace-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "iconos/marketplace-mask-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "iconos/marketplace-mask-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "iconos/insignia-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Buscar",
+      "description": "Negocios, productos y servicios",
+      "url": "/marketplace/#/buscar",
+      "icons": [
+        {
+          "src": "iconos/marketplace-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Mis pedidos",
+      "description": "Mira cómo va lo que pediste",
+      "url": "/marketplace/#/pedidos",
+      "icons": [
+        {
+          "src": "iconos/marketplace-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "Mis citas",
+      "description": "Tus citas agendadas",
+      "url": "/marketplace/#/pedidos/citas",
+      "icons": [
+        {
+          "src": "iconos/marketplace-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "iconos/captura-cel-1.png",
+      "sizes": "780x1386",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Compra, pide comida, encarga y agenda"
+    },
+    {
+      "src": "iconos/captura-pc-1.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "GROW Marketplace"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://matianicolaapontefeliz-art.github.io/marketplace/manifest.json",
+      "id": "https://matianicolaapontefeliz-art.github.io/marketplace/"
+    }
+  ],
+  "prefer_related_applications": false
+}
